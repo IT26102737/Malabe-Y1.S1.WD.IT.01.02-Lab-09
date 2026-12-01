@@ -24,7 +24,7 @@ public class IT26102737Lab9Q4 {
             
             System.out.print("Enter Exam Paper Mark (out of 100) for " + names[i] + ": ");
             examMarks[i] = input.nextDouble();
-            input.nextLine(); // Skip reading the newline character by Scanner
+            input.nextLine(); 
             
             finalMarks[i] = calcFinalMark(assignmentMarks[i], examMarks[i]); 
             grades[i] = findGrades(finalMarks[i]);
@@ -43,7 +43,7 @@ public class IT26102737Lab9Q4 {
     }
     
     public static double calcFinalMark(double assignmentMark, double examMark) {
-        return (assignmentMark * 0.3) + (examMark * 0.7); // 30% assignment, 70% exam
+        return (assignmentMark * 0.3) + (examMark * 0.7); 
     }
     
     public static char findGrades(double finalMark) {
