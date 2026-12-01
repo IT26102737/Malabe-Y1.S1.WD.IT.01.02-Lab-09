@@ -26,7 +26,6 @@ public class IT26102737Lab9Q4 {
             examMarks[i] = input.nextDouble();
             input.nextLine(); // Skip reading the newline character by Scanner
             
-            // Calculate final mark and grade
             finalMarks[i] = calcFinalMark(assignmentMarks[i], examMarks[i]); // Call 'calcFinalMark' Method
             grades[i] = findGrades(finalMarks[i]); // Call 'findGrades' Method
             
